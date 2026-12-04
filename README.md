@@ -54,5 +54,3 @@ I am a dedicated **Cybersecurity** undergraduate student at the **Arab Academy f
 | **Binary-to-Decimal Converter** | Low-level numerical base conversion routine implemented at the instruction-set level. | `Marie Assembly` |
 
 ---
-
-### 📜 Certifications &
